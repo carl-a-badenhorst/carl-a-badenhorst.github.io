@@ -1,0 +1,13 @@
+title: Carl Badenhorst
+description: Personal portfolio
+baseurl: ""
+url: "https://carl-a-badenhorst.github.io"
+
+# No gem theme (theme key omitted — not using a Jekyll theme gem; Pico CSS + /style.css only).
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+exclude:
+  - README.md
